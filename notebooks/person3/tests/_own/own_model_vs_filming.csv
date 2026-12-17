@@ -1,0 +1,5 @@
+model,measure,SD_frames,SD_filming,df_frames,df_filming,SEM_1,MDC95_1,SEM_3,MDC95_3
+da3-nested,volume_ml,12.393,26.237,180,60,29.016,80.429,27.195,75.38
+da3-nested,circ_10cm,0.292,0.059,180,60,0.297,0.824,0.178,0.494
+vggt-omega,volume_ml,5.839,13.788,180,60,14.973,41.503,14.194,39.343
+vggt-omega,circ_10cm,0.306,0.0,180,60,0.306,0.849,0.177,0.49

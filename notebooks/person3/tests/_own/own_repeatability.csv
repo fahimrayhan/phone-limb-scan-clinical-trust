@@ -1,0 +1,5 @@
+model,measure,runs,n_subjects,k_repeats,mean,CV_pct,ICC_1_1,ICC_2_1,ICC_3_1,SEM,MDC95,ICC_2_1_CI95
+da3-nested,volume_ml,single (first offset),30,3,901.05,3.126,0.954,0.954,0.953,30.757,85.253,"[0.92, 0.98]"
+da3-nested,circ_10cm,single (first offset),30,3,24.004,1.113,-0.099,-0.104,-0.103,0.291,0.806,"[-0.26, 0.12]"
+vggt-omega,volume_ml,single (first offset),30,3,929.866,1.425,0.989,0.989,0.989,14.429,39.994,"[0.98, 0.99]"
+vggt-omega,circ_10cm,single (first offset),30,3,24.071,1.222,-0.052,-0.052,-0.052,0.337,0.933,"[-0.22, 0.18]"

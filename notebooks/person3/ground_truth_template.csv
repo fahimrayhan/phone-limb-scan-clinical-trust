@@ -1,0 +1,7 @@
+scan_id,video_file,person,limb,side,phone,condition,repeat,ring_distance_cm,circ_0cm,circ_5cm,circ_10cm,circ_15cm,circ_20cm,circ_0cm_rep2,circ_5cm_rep2,circ_10cm_rep2,circ_15cm_rep2,circ_20cm_rep2,circ_0cm_rep3,circ_5cm_rep3,circ_10cm_rep3,circ_15cm_rep3,circ_20cm_rep3,water_distal_ml_1,water_distal_ml_2,water_distal_ml_3,water_proximal_ml_1,water_proximal_ml_2,water_proximal_ml_3,notes
+P1_forearm_L_good_normal_r1,P1_forearm_L_good_normal_r1.mp4,P1,forearm,L,good,normal,1,20.0,,,,,,,,,,,,,,,,,,,,,,
+P1_forearm_L_good_normal_r2,P1_forearm_L_good_normal_r2.mp4,P1,forearm,L,good,normal,2,20.0,,,,,,,,,,,,,,,,,,,,,,same arm as r1 - rings not moved
+P1_forearm_L_cheap_normal_r1,P1_forearm_L_cheap_normal_r1.mp4,P1,forearm,L,cheap,normal,1,20.0,,,,,,,,,,,,,,,,,,,,,,same ground truth as good_normal
+P1_forearm_L_good_dim_r1,P1_forearm_L_good_dim_r1.mp4,P1,forearm,L,good,dim,1,20.0,,,,,,,,,,,,,,,,,,,,,,
+P1_forearm_L_good_shaky_r1,P1_forearm_L_good_shaky_r1.mp4,P1,forearm,L,good,shaky,1,20.0,,,,,,,,,,,,,,,,,,,,,,
+P1_leg_L_good_normal_r1,P1_leg_L_good_normal_r1.mp4,P1,lower_leg,L,good,normal,1,20.0,,,,,,,,,,,,,,,,,,,,,,

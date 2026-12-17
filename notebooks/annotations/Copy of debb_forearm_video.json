@@ -1,0 +1,46 @@
+{
+ "video": "Copy of debb_forearm_video.mov",
+ "anchor_frame": 524,
+ "frame_hw": [
+  1080,
+  1920
+ ],
+ "card": [
+  [
+   1183.0,
+   294.0
+  ],
+  [
+   1490.0,
+   305.0
+  ],
+  [
+   1481.0,
+   564.0
+  ],
+  [
+   1176.0,
+   529.0
+  ]
+ ],
+ "ring5": [
+  705.0,
+  794.0
+ ],
+ "ring15": [
+  1208.0,
+  800.0
+ ],
+ "tape": {
+  "5": [
+   16.5
+  ],
+  "10": [
+   19.4
+  ],
+  "15": [
+   23.0
+  ]
+ },
+ "note": "coordinates read from gridded frame by Claude; please verify"
+}
