@@ -1,9 +1,7 @@
-# Can a clinic trust it twice?
-### Repeatability and cost of phone-video limb measurement with feed-forward 3D models
+# Can a clinic trust a phone-video limb scan?
+### Repeatability, clinical readiness and cost of feed-forward 3D models for limb measurement
 
-**Course:** 1MD049 Contemporary Methods for Visual Data Analysis, Uppsala University (Task 3: phone-scan prosthetic limbs)
-**Role:** Person 3: repeatability and cost
-**Author:** Fahim Rayhan
+**Author:** Fahim Rayhan · MSc Image Analysis and Machine Learning, Uppsala University · 2026
 
 ---
 
@@ -11,7 +9,7 @@
 
 A prosthetic socket is fitted from limb measurements, and weeks later the limb is scanned again to see whether it has shrunk or swollen. That only works if **two scans of an unchanged limb give the same answer**.
 
-This repository tests whether a phone video plus a pretrained feed-forward 3D model gives repeatable limb girths, and what each scan costs in time and GPU memory.
+This project tests whether a phone video plus a pretrained feed-forward 3D model gives repeatable limb girths, whether that is good enough for clinical follow-up, and what each scan costs in time and GPU memory.
 
 **Short answer:** not yet. The models repeat well on the same video, but filming the arm again moves the girth by 1.3–4.2 cm. Filming is the weak point, not the model.
 
@@ -90,7 +88,7 @@ The Pi3X numbers include its 6 failed runs on video 2.
 **Findings**
 1. **Re-running is stable; re-filming is not.** For VGGT, Pi3X and DA3 the error from filming again is 3–6× larger than the error from frame choice. VGGT-Omega is the exception: it is already unstable between re-runs of the same video.
 2. **One close-up video breaks it.** Video 2 was filmed close-up, with the arm filling the frame and the card at the edge. It gives a dented cross-section that is 3.6 cm too small with VGGT, also reads low for DA3, and fails the quality check in all 6 Pi3X runs.
-3. **Best model for repeatability:** VGGT (most repeatable and fastest, but reads 0.5–2 cm small). From the team pair, DA3 is steadier than VGGT-Omega; VGGT-Omega is faster and about 40 % lighter on memory.
+3. **Best model for repeatability:** VGGT (most repeatable and fastest, but reads 0.5–2 cm small). Between VGGT-Omega and DA3, DA3 is steadier, while VGGT-Omega is faster and about 40 % lighter on memory.
 4. **Cost is not the barrier:** every model scans in under 15 s on one 16 GB GPU.
 5. **Clinically:** two scans must differ by roughly 5–13 cm before a change is real, which is too coarse to follow a limb between visits. A filming routine is needed: fixed distance, whole limb and card in view, no close-ups.
 
@@ -154,8 +152,10 @@ Videos, extracted frames and model weights are **not** included: they are person
 - Wang, Y., Zhou, J., Zhu, H., Chang, W., Zhou, Y., Li, Z., Chen, J., Pang, J., Shen, C., He, T. **π³: Permutation-Equivariant Visual Geometry Learning.** ICLR 2026. arXiv:2507.13347
 - Lin, H., Chen, S., Liew, J. H., Chen, D. Y., et al. **Depth Anything 3: Recovering the Visual Space from Any Views.** ICLR 2026. arXiv:2511.10647
 
-Model weights are subject to their own licences (several are non-commercial research licences). This repository contains only my own code and results.
+## Licence
+
+Code: MIT (see `LICENSE`). Model weights are not included and are subject to their own licences (several are non-commercial research licences).
 
 ## Acknowledgements
 
-Team Task 3, 1MD049: Person 1 (accuracy), Person 2 (real-world conditions), Person 3 (repeatability and cost). Compute: UPPMAX Pelle (project uppmax2026-1-299) and Google Colab.
+Developed as part of a group project in 1MD049 Contemporary Methods for Visual Data Analysis, Uppsala University (Group H: Chidinma Deborah Ezeoke, Md Fahim, Jianwei (Alaric) Yang). This repository contains my part: clinical trust, repeatability and cost. Compute: UPPMAX (Pelle) and Google Colab.
